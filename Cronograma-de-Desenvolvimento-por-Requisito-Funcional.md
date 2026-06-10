@@ -1,35 +1,55 @@
 # Cronograma de Desenvolvimento por Requisito Funcional
 
-Este cronograma apresenta o planejamento do desenvolvimento dos requisitos funcionais do sistema de Clínica Veterinária.
+## 1ª Etapa (12/03/2026 a 18/05/2026)
 
-## RF01 – Cadastro, Login e Logout de Usuários
+### RF01 – Cadastro, Login e Logout
 
-**Período:** 19/05/2026 – 31/05/2026
+* Cadastro de usuários;
+* Login e logout;
+* Testes da funcionalidade.
 
-## RF02 – Agendamento de Consultas
+---
 
-**Período:** 01/06/2026 – 15/06/2026
+## 2ª Etapa (19/05/2026 a 20/07/2026)
 
-## RF03 – Agendamento de Serviços (Banho e Tosa)
+### RF02 – Agendamento de Consultas
 
-**Período:** 16/06/2026 – 30/06/2026
+* Cadastro de consultas;
+* Alteração e cancelamento de consultas;
+* Testes da funcionalidade.
 
-## RF04 – Venda de Produtos
+### RF03 – Agendamento de Serviços (Banho, Tosa e Outros)
 
-**Período:** 11/09/2026 – 25/09/2026
+* Cadastro de serviços;
+* Agendamento de serviços;
+* Testes da funcionalidade.
 
-## RF05 – Adicionar Produtos ao Carrinho
+---
 
-**Período:** 26/09/2026 – 05/10/2026
+## 3ª Etapa (10/08/2026 a 13/10/2026)
 
-## RF06 – Busca de Produtos
+### RF04 – Venda de Produtos
 
-**Período:** 06/10/2026 – 13/10/2026
+* Cadastro e listagem de produtos;
+* Testes da funcionalidade.
 
-## Atividades Complementares
+### RF05 – Adicionar Produtos ao Carrinho
 
-* Planejamento e levantamento de requisitos: 12/03/2026 – 10/04/2026
-* Prototipação e modelagem das telas: 11/04/2026 – 18/05/2026
-* Desenvolvimento do frontend: 10/08/2026 – 10/09/2026
-* Containerização e implantação com Kubernetes: 14/10/2026 – 15/11/2026
-* Testes finais, documentação e apresentação: 16/11/2026 – 18/12/2026
+* Inclusão e remoção de produtos no carrinho;
+* Testes da funcionalidade.
+
+### RF06 – Busca de Produtos
+
+* Pesquisa de produtos;
+* Exibição dos resultados;
+* Testes da funcionalidade.
+
+---
+
+## 4ª Etapa (14/10/2026 a 18/12/2026)
+
+### Finalização
+
+* Correção de erros;
+* Documentação;
+* Apresentação do projeto.
