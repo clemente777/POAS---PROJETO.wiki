@@ -44,6 +44,17 @@
 * Exibição dos resultados;
 * Testes da funcionalidade.
 
+### RF07 – Dashboard e Visualização de Dados
+
+* Exibição de uma visão geral das principais informações do sistema, como quantidade de consultas, serviços agendados, produtos cadastrados e vendas     realizadas;
+* Apresentação das informações por meio de gráficos e indicadores visuais, facilitando a análise dos dados.
+
+### RF08 – Gerenciamento de Clientes
+
+* Cadastro de clientes;
+* Listagem de clientes cadastrados;
+* Busca de clientes.
+
 ---
 
 ## 4ª Etapa (14/10/2026 a 18/12/2026)
