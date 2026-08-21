@@ -71,25 +71,25 @@
 * O sistema deverá impedir que usuários não autenticados acessem diretamente funcionalidades protegidas.
 * O sistema deverá restringir o acesso às informações de acordo com as permissões do usuário autenticado.
 
-## RNF05 – Adaptação a dispositivos
+## RNF03 – Adaptação a dispositivos
 
 * O sistema deverá permitir a utilização de suas funcionalidades em computadores, tablets e smartphones.
 * A interface deverá adaptar seus elementos ao tamanho da tela do dispositivo utilizado.
 * As funcionalidades principais não deverão depender exclusivamente de uma resolução específica de tela.
 
-## RNF06 – Integridade das informações
+## RNF04 – Integridade das informações
 
 * O sistema deverá impedir o armazenamento de dados que não atendam às regras de validação definidas.
 * As operações de cadastro, alteração e exclusão deverão manter a consistência das informações armazenadas.
 * O sistema não deverá armazenar parcialmente uma operação que não tenha sido concluída corretamente.
 
-## RNF07 – Organização do código-fonte
+## RNF05 – Organização do código-fonte
 
 * O código-fonte deverá ser organizado em módulos de acordo com as responsabilidades de cada funcionalidade.
 * O sistema deverá manter separadas as responsabilidades relacionadas à interface, regras de negócio e acesso aos dados.
 * A organização do código deverá permitir a realização de alterações e correções sem afetar funcionalidades não relacionadas.
 
-## RNF08 – Validação das entradas
+## RNF06 – Validação das entradas
 
 * O sistema deverá validar os dados informados pelo usuário antes de realizar o armazenamento das informações.
 * O sistema deverá impedir o envio de campos obrigatórios vazios.
