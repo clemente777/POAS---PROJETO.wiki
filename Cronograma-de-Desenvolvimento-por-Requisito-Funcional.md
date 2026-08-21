@@ -71,16 +71,6 @@
 * O sistema deverá impedir que usuários não autenticados acessem diretamente funcionalidades protegidas.
 * O sistema deverá restringir o acesso às informações de acordo com as permissões do usuário autenticado.
 
-## RNF03 – Tempo de resposta
-
-* O sistema deverá apresentar o resultado das operações de consulta, cadastro, alteração e exclusão em até 3 segundos em condições normais de funcionamento.
-* O sistema deverá retornar os resultados das buscas de produtos sem exigir o recarregamento completo da página.
-
-## RNF04 – Disponibilidade do sistema
-
-* O sistema deverá permanecer disponível para acesso durante 24 horas por dia, de acordo com a proposta de atendimento da clínica veterinária.
-* Quando ocorrer uma indisponibilidade ou falha durante uma operação, o sistema deverá informar o usuário sobre o problema ocorrido.
-
 ## RNF05 – Adaptação a dispositivos
 
 * O sistema deverá permitir a utilização de suas funcionalidades em computadores, tablets e smartphones.
