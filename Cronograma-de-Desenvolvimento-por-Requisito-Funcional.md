@@ -60,51 +60,51 @@
 
 # Requisitos Não Funcionais
 
-## RNF01 – Usabilidade
+## RNF01 – Navegação entre funcionalidades
 
-- O sistema deverá possuir uma interface simples e fácil de utilizar;
-- As informações deverão ser apresentadas de forma clara e organizada.
+* O sistema deverá permitir que o usuário navegue entre as funcionalidades disponíveis por meio de uma estrutura de navegação consistente.
+* O sistema deverá manter os elementos de navegação organizados e identificáveis em todas as telas.
 
+## RNF02 – Controle de acesso
 
-## RNF02 – Segurança
+* O sistema deverá exigir autenticação por login e senha para permitir o acesso às funcionalidades restritas.
+* O sistema deverá impedir que usuários não autenticados acessem diretamente funcionalidades protegidas.
+* O sistema deverá restringir o acesso às informações de acordo com as permissões do usuário autenticado.
 
-- O sistema deverá exigir login para acesso às funcionalidades que necessitam de autenticação;
-- Os dados dos usuários deverão ser protegidos contra acessos não autorizados.
+## RNF03 – Tempo de resposta
 
+* O sistema deverá apresentar o resultado das operações de consulta, cadastro, alteração e exclusão em até 3 segundos em condições normais de funcionamento.
+* O sistema deverá retornar os resultados das buscas de produtos sem exigir o recarregamento completo da página.
 
-## RNF03 – Desempenho
+## RNF04 – Disponibilidade do sistema
 
-- O sistema deverá apresentar as informações e resultados das operações em tempo adequado;
-- As buscas de produtos e clientes deverão ser realizadas de forma eficiente.
+* O sistema deverá permanecer disponível para acesso durante 24 horas por dia, de acordo com a proposta de atendimento da clínica veterinária.
+* Quando ocorrer uma indisponibilidade ou falha durante uma operação, o sistema deverá informar o usuário sobre o problema ocorrido.
 
+## RNF05 – Adaptação a dispositivos
 
-## RNF04 – Disponibilidade
+* O sistema deverá permitir a utilização de suas funcionalidades em computadores, tablets e smartphones.
+* A interface deverá adaptar seus elementos ao tamanho da tela do dispositivo utilizado.
+* As funcionalidades principais não deverão depender exclusivamente de uma resolução específica de tela.
 
-- O sistema deverá estar disponível para utilização durante 24 horas, de acordo com a proposta da clínica veterinária.
+## RNF06 – Integridade das informações
 
+* O sistema deverá impedir o armazenamento de dados que não atendam às regras de validação definidas.
+* As operações de cadastro, alteração e exclusão deverão manter a consistência das informações armazenadas.
+* O sistema não deverá armazenar parcialmente uma operação que não tenha sido concluída corretamente.
 
-## RNF05 – Compatibilidade
+## RNF07 – Organização do código-fonte
 
-- O sistema deverá funcionar em navegadores modernos;
-- O sistema deverá poder ser acessado por diferentes dispositivos.
+* O código-fonte deverá ser organizado em módulos de acordo com as responsabilidades de cada funcionalidade.
+* O sistema deverá manter separadas as responsabilidades relacionadas à interface, regras de negócio e acesso aos dados.
+* A organização do código deverá permitir a realização de alterações e correções sem afetar funcionalidades não relacionadas.
 
+## RNF08 – Validação das entradas
 
-## RNF06 – Confiabilidade
-
-- O sistema deverá manter os dados cadastrados de forma consistente;
-- As operações realizadas pelos usuários não deverão causar perda indevida de informações.
-
-
-## RNF07 – Manutenibilidade
-
-- O sistema deverá possuir código organizado, facilitando sua manutenção e futuras alterações.
-
-
-## RNF08 – Validação de Dados
-
-- O sistema deverá validar os dados informados pelos usuários;
-- O sistema deverá informar quando forem inseridos dados inválidos ou incompletos.
-
+* O sistema deverá validar os dados informados pelo usuário antes de realizar o armazenamento das informações.
+* O sistema deverá impedir o envio de campos obrigatórios vazios.
+* O sistema deverá verificar se os dados informados atendem ao formato e às regras definidas para cada campo.
+* O sistema deverá informar ao usuário quais dados estão inválidos ou incompletos antes de concluir a operação.
 
 ---
 
@@ -112,6 +112,8 @@
 
 ### Finalização
 
-* Correção de erros;
-* Documentação;
+* Correção de erros identificados durante os testes;
+* Realização dos testes finais das funcionalidades;
+* Atualização da documentação do projeto;
+* Preparação da apresentação final;
 * Apresentação do projeto.
